@@ -2,7 +2,10 @@
 
 一款专为 Home Assistant 打造的 **发烧级、全屏高信息密度、赛博竞速风 (Cyberpunk Racing)** 极致响应式仪表盘方案。
 
-![Racing UI Demo](https://w.wallhaven.cc/full/qd/wallhaven-qd9rm5.png)
+<img width="2552" height="1274" alt="image" src="https://github.com/user-attachments/assets/65f12baf-eff0-4b64-a08a-ade5658f6a12" />
+<img width="2552" height="1274" alt="image" src="https://github.com/user-attachments/assets/b7466b39-e4ff-47b8-b4a2-192f6c56e575" />
+<img width="2552" height="1274" alt="image" src="https://github.com/user-attachments/assets/60251316-2bf4-4f35-bf81-d612c4eb90e9" />
+
 
 ## 🌟 核心设计理念 (Core Philosophy)
 常规的 Home Assistant 仪表盘往往充斥着大面积留白和宽大呆板的卡片，在设备较多时需要频繁进行上下或横向滚动，效率极低。
