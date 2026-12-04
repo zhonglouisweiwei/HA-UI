@@ -1,5 +1,7 @@
 # 🏎️ GT Racing Cockpit UI
 
+最新实际使用的「全屋智控」界面已单独归档，见 [加密备份和恢复说明](backups/home-night/README.md)。
+
 一款专为 Home Assistant 打造的 **发烧级、全屏高信息密度、赛博竞速风 (Cyberpunk Racing)** 极致响应式仪表盘方案。
 
 <img width="2552" height="1274" alt="image" src="https://github.com/user-attachments/assets/65f12baf-eff0-4b64-a08a-ade5658f6a12" />
